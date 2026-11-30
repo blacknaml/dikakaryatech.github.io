@@ -5,7 +5,7 @@
     <div class="attr-nav button theme circle">
       <ul>
         <li>
-          <a href="{{ "en/index.html" | absolute_url }}#contact" aria-label="Contact Dika Karya Tech">Contact</a>
+          <a href="{{ 'en/index.html' | absolute_url }}#contact" aria-label="Contact Dika Karya Tech">Contact</a>
         </li>
       </ul>
     </div>
@@ -21,8 +21,8 @@
       >
         <i class="fa fa-bars"></i>
       </button>
-      <a class="navbar-brand" href="{{ "" | absolute_url }}" aria-label="Menu Dika Karya Tech">
-        <img src="{{"assets/img/logo.svg" | absolute_url }} " class="logo" alt="Dika Karya Tech | Trusted Software Developer Company" />
+      <a class="navbar-brand" href="{{ '' | absolute_url }}" aria-label="Menu Dika Karya Tech">
+        <img src="{{ 'assets/img/logo.svg' | absolute_url }}" class="logo" alt="Dika Karya Tech | Trusted Software Developer Company" />
       </a>
     </div>
     <!-- End Header Navigation -->
@@ -38,13 +38,13 @@
               {% if page.url == "/en/" %}
                 <a class="smooth-menu" href="#{{ item.tagar | downcase }}">{{ item.name }}</a>
               {% else %}
-                <a class="smooth-menu" href="{{ "en/index.html" | absolute_url }}#{{ item.tagar | downcase }}">{{ item.name }}</a>
+                <a class="smooth-menu" href="{{ 'en/index.html' | absolute_url }}#{{ item.tagar | downcase }}">{{ item.name }}</a>
               {% endif %}    
             {% endif %}
           </li>
         {% endfor %}
         <li style="padding: 25px 0 !important;">
-          <a class="btn btn-secondary nav-link" role="button" style="border: 1px solid #e7e7e7 !important; padding: 8px 10px !important;" href="{{ "index.html" | absolute_url }}">
+          <a class="btn btn-secondary nav-link" role="button" style="border: 1px solid #e7e7e7 !important; padding: 8px 10px !important;" href="{{ 'index.html' | absolute_url }}">
             <span class="lang-icon lang-icon-id" style="vertical-align: middle; box-shadow: 0 0 2px 2px indianred;"></span>
           </a>
         </li>

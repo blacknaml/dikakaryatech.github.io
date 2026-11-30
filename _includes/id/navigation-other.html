@@ -9,7 +9,7 @@
     <div class="attr-nav button theme circle">
       <ul>
         <li>
-          <a href="{{ "index.html" | absolute_url }}#contact">Kontak</a>
+          <a href="{{ 'index.html' | absolute_url }}#contact">Kontak</a>
         </li>
       </ul>
     </div>
@@ -25,8 +25,8 @@
       >
         <i class="fa fa-bars"></i>
       </button>
-      <a class="navbar-brand" href="{{ "" | absolute_url }}">
-        <img src="{{"assets/img/logo.svg" | absolute_url }} " class="logo" alt="Dika Karya Tech | Trusted Software Developer Company" />
+      <a class="navbar-brand" href="{{ '' | absolute_url }}">
+        <img src="{{ 'assets/img/logo.svg' | absolute_url }}" class="logo" alt="Dika Karya Tech | Trusted Software Developer Company" />
       </a>
     </div>
     <!-- End Header Navigation -->
@@ -42,7 +42,7 @@
               {% if page.url == "/" %}
                 <a class="smooth-menu" href="index.html#{{ item.tagar | downcase }}">{{ item.name }}</a>
               {% else %}
-                <a class="smooth-menu" href="{{ "index.html" | absolute_url }}#{{ item.tagar | downcase }}">{{ item.name }}</a>
+                <a class="smooth-menu" href="{{ 'index.html' | absolute_url }}#{{ item.tagar | downcase }}">{{ item.name }}</a>
               {% endif %}    
             {% endif %}
           </li>
