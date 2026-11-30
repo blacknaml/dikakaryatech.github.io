@@ -19,7 +19,7 @@ description: "Panduan untuk Direktur Keuangan (CFO) dan Pemilik Bisnis dalam men
 permalink: /blog/kalkulasi-roi-investasi-ai-perusahaan-kecerdasan-buatan.html
 ---
 
-Ada satu ketakutan tidak berdasar yang sering kami temui saat berdiskusi dengan para Direktur Keuangan (CFO) dan Pemilik Bisnis skala menengah: **Mereka fobia mendengar kata "Kecerdasan Buatan" (AI).** 
+Ada satu ketakutan tidak berdasar yang sering kami temui saat berdiskusi dengan para Pemimpin Perusahaan dan Pemilik Bisnis: **Mereka fobia mendengar kata "Kecerdasan Buatan" (AI).** 
 
 Di benak mayoritas pimpinan perusahaan, menerapkan AI berarti harus merekrut tim ilmuwan data (*Data Scientist*) bergaji puluhan juta, menyewa *server* GPU super-komputer berharga miliaran rupiah, dan meneliti algoritma rumit seperti yang dilakukan Google atau Microsoft. Kesalahpahaman ekstrem ini membuat banyak perusahaan menunda adopsi AI dan membiarkan biaya operasional mereka membengkak.
 

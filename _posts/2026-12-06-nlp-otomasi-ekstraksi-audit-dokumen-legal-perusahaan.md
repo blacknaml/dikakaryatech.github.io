@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Selamat Tinggal Data Entry Manual: Cara Teknologi NLP Memangkas Waktu Audit Dokumen Legal Hingga 90%"
+title: "Cara NLP Meringkas Waktu Audit Dokumen Legal Sampai Dengan 90%"
 author: debi
 date: 2026-12-06 10:00:00 +0700
 image: /assets/img/ekstraksi-nlp-dokumen-legal-ai.webp
