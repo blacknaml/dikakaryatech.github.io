@@ -7,7 +7,7 @@ image: /assets/img/biaya-pembuatan-software-ai-custom.webp
 categories: [analisa-finansial, strategi-bisnis, kecerdasan-buatan]
 tags: [Harga pembuatan software AI, Biaya integrasi LLM lokal, Vendor AI terjangkau Surabaya, Custom AI Development, Transparansi Biaya IT]
 related_post: related-posts.html
-cta_section: cta-rfq-ai.html
+cta_section: cta-whatsapp.html
 cta_title: "Dapatkan Estimasi Biaya (RAB) Proyek AI Anda Sekarang"
 cta_description: "Berhenti menerka-nerka anggaran. Ajukan Request for Quotation (RFQ) ke Dika Karya Tech dan dapatkan rincian biaya yang transparan, logis, dan bebas dari biaya tersembunyi (hidden fees)."
 cta_button_text: "Ajukan Request for Quotation (RFQ)"
